@@ -1,4 +1,4 @@
-# Welcome DevilutionX guide on how to run the game with additional arguments!
+# Welcome to DevilutionX guide on how to run the game with additional arguments!
 
 This guide will list and explain the available additional arguments when running DevilutionX. This will permit additional configurability when running the game.
 

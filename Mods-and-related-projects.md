@@ -28,6 +28,12 @@ Repo: https://github.com/DakkJaniels/DevilutionX-MiddleEarthMod
 
 Repo: https://github.com/ikonomov/DiabloX
 
+## Diablo Core (Windows-only mod based on DevilutionX 1.3.0)
+
+Moving Diablo into more of a rogue-like/ironman style game by default.
+
+https://github.com/julealgon/DiabloCore
+
 # Ports
 
 ## Raspberry Pi Sense HAT Renderer

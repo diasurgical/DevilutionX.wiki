@@ -106,8 +106,8 @@ Login to GOG.com and download the [Diablo_Setup.exe](https://www.gog.com/downloa
 
 Download and Open [UserLAnd](https://play.google.com/store/apps/details?id=tech.ula&hl=en_US&gl=US)  
 Click Ubuntu to install and select terminal  
-Update and Install innoextract  
-`sudo apt update && sudo apt install innoextract`
+Install innoextract  
+`sudo apt install innoextract`
 
 Download and Open [File Manager +](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager)  
 Go to Storage/Download  

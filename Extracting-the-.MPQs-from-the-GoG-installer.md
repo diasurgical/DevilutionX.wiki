@@ -102,7 +102,7 @@ Windows: `copy c:\some\path\*.mpq c:\some\new\path\`
 
 Open DevilutionX then close it  
 
-Login to GOG.com and download the [Diablo setup exe](https://www.gog.com/downloads/diablo/en1installer0)  
+Login to GOG.com and download the [Diablo_Setup.exe](https://www.gog.com/downloads/diablo/en1installer0)  
 
 Download and Open [UserLAnd](https://play.google.com/store/apps/details?id=tech.ula&hl=en_US&gl=US)  
 Click Ubuntu to install and select terminal  
@@ -120,5 +120,28 @@ Go to /storage/internal and extract the MPQs
 
 Go back to File Manager +  
 Copy or Move all MPQs to Storage/Android/data/org.diasurgical.devilutionx/files  
+
+Open DevilutionX
+
+# iOS
+
+Open DevilutionX then close it  
+
+Login to GOG.com and download the [Diablo_Setup.exe](https://www.gog.com/downloads/diablo/en1installer0)  
+
+Download and Open [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243)  
+Install innoextract  
+`apk add innoextract`  
+
+Open the iOS Files app  
+Go to your Downloads folder
+Copy or Move setup_diablo_1.09_hellfire_v2_(30038).exe to iSH > root
+
+Go back to iSH  
+Extract the MPQs  
+`innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`
+
+Go back to Files  
+Copy or Move all MPQs to On My iPhone > DevilutionX
 
 Open DevilutionX

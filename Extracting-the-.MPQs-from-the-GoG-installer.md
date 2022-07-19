@@ -5,6 +5,7 @@
 Get the latest Windows release from [Innoextract Github](https://github.com/dscharrer/innoextract/releases/latest)  
 Ubuntu 20.04 and up you can install with `sudo apt install innoextract`  
 For macOS you can use [homebrew](https://brew.sh): `brew install innoextract`  
+For [Android](https://github.com/diasurgical/devilutionX/wiki/Extracting-the-.MPQs-from-the-GoG-installer/#android) follow the directions at the bottom of the page 
 
 ## Install required dependencies for innoextract compilation
 
@@ -96,3 +97,28 @@ Done.
 Linux: `cp /some/path/*.mpq /some/new/path/`  
 macOS: `cp *.[mM][pP][qQ] ~/Library/Application\ Support/diasurgical/devilution`  
 Windows: `copy c:\some\path\*.mpq c:\some\new\path\`  
+
+# Android
+
+Open DevilutionX then close it  
+
+Login to GOG.com and download the [Diablo setup exe](https://www.gog.com/downloads/diablo/en1installer0)  
+
+Download and Open [UserLAnd](https://play.google.com/store/apps/details?id=tech.ula&hl=en_US&gl=US)  
+Click Ubuntu to install and select terminal  
+Update and Install innoextract  
+`sudo apt update && sudo apt install innoextract`
+
+Download and Open [File Manager +](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager)  
+Go to Storage/Download  
+Copy or Move setup_diablo_1.09_hellfire_v2_(30038).exe to Storage/Android/Data/tech.ula/files/storage  
+(When opening the Data folder for the first time you will need to press OK and USE THIS FOLDER and ALLOW)  
+
+Go back to UserLAnd  
+cd /storage/internal  
+`innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`  
+
+Go back to File Manager +  
+Copy or Move all MPQs to Storage/Android/data/org.diasurgical.devilutionx/files  
+
+Open DevilutionX

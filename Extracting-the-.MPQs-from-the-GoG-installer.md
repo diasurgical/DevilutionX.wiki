@@ -115,8 +115,8 @@ Copy or Move setup_diablo_1.09_hellfire_v2_(30038).exe to Storage/Android/Data/t
 (When opening the Data folder for the first time you will need to press OK and USE THIS FOLDER and ALLOW)  
 
 Go back to UserLAnd  
-cd /storage/internal  
-`innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`  
+Go to /storage/internal and extract the MPQs  
+`cd /storage/internal && innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`
 
 Go back to File Manager +  
 Copy or Move all MPQs to Storage/Android/data/org.diasurgical.devilutionx/files  

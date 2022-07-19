@@ -5,7 +5,7 @@
 Get the latest Windows release from [Innoextract Github](https://github.com/dscharrer/innoextract/releases/latest)  
 Ubuntu 20.04 and up you can install with `sudo apt install innoextract`  
 For macOS you can use [homebrew](https://brew.sh): `brew install innoextract`  
-For [Android](https://github.com/diasurgical/devilutionX/wiki/Extracting-the-.MPQs-from-the-GoG-installer/#android) follow the directions at the bottom of the page 
+For [Android](https://github.com/diasurgical/devilutionX/wiki/Extracting-the-.MPQs-from-the-GoG-installer/#android) and [iOS](https://github.com/diasurgical/devilutionX/wiki/Extracting-the-.MPQs-from-the-GoG-installer/#iOS) follow the directions at the bottom of the page 
 
 ## Install required dependencies for innoextract compilation
 

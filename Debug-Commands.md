@@ -14,7 +14,7 @@ At the moment there are:
 | give map     | Reveal the map.                                                                               |
 | take map     | Hide the map.                                                                                 |
 | changelevel  | Moves to specifided {level} (use 0 for town).                                                 |
-| map          | Load a quest level {level}. (More info: https://github.com/diasurgical/devilutionX/pull/4567) |
+| map          | Load a custom level (More info: https://github.com/diasurgical/devilutionX/pull/4567)         |
 | visit        | Visit a towner.                                                                               |
 | restart      | Resets specified {level}.                                                                     |
 | god          | Toggles godmode.                                                                              |

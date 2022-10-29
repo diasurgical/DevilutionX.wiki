@@ -153,7 +153,7 @@ In the file browser that appears, navigate to the DevilutionX directory and use 
 This may take a few seconds, the file browser will close automatically when the import complete  
 Open DevilutionX to start playing  
 
-_Note: The import process copies the MPQ files into internal storage for the DevilutionX app.
+_Note: The import process copies the MPQ files into external storage for the DevilutionX app.
        Once you have verified that the app is working, feel free to delete the DevilutionX directory to free up space._  
 
 # iOS

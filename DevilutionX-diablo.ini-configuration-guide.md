@@ -84,14 +84,6 @@ Scales the image using whole number pixel ratio. If `Fit to Screen` is enabled a
 0=disabled, 1=enabled;
 Forces waiting for Vertical Sync. Prevents tearing effect when drawing a frame. Disabling it can help with mouse lag on some systems.
 
-### `Blended Transparency=1`
-0=disabled, 1=enabled;
-Enables uniform transparency mode.
-This setting affects the transparency on walls, game text menus, and boxes.
-If disabled will default to old checkerboard transparency.
-
-![](/diasurgical/devilutionX/wiki/transparency.png)
-
 ### `Gamma Correction=100`
 Min=100, Max=30;
 Adjust game brightness setting the lower the number the brighter the screen.

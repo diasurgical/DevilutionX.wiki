@@ -6,4 +6,4 @@ This page and the linked branch with changes to source code of DevilutionX are i
    * name of the folder used for saving character, stash and user configuration files (Source/utils/paths.cpp)
 Compiling builds for all operating systems supported by DevilutionX is possible, but requires additional changes.
 
-https://github.com/diasurgical/devilutionX/compare/master...ikonomov:DiabloX:Modding-Guidelines
+[Mod Example](https://github.com/diasurgical/devilutionX/compare/master...ikonomov:DiabloX:Modding-Guidelines)

@@ -4,6 +4,7 @@ This page and the linked branch with changes to source code of DevilutionX are i
    * game ID for Discord (Source/discord/discord.cpp)
    * names for character and stash files with a password that allows control of compatibility between builds (Source/pfile.cpp)
    * name of the folder used for saving character, stash and user configuration files (Source/utils/paths.cpp)
+
 Compiling builds for all operating systems supported by DevilutionX is possible, but requires additional changes.
 
 #### [Example mod](https://github.com/diasurgical/devilutionX/compare/master...ikonomov:DiabloX:Modding-Guidelines)

@@ -8,4 +8,4 @@ This page and the linked branch with changes to the source code of DevilutionX a
 
 Compiling builds for all operating systems supported by DevilutionX is possible, but requires additional changes.
 
-#### [Example mod](https://github.com/diasurgical/devilutionX/compare/master...ikonomov:DiabloX:Modding-Guidelines)
+#### [Example mod](https://github.com/diasurgical/devilutionX/compare/master...ikonomov:DiabloX:modding-guidelines)

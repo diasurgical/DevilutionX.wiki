@@ -3,9 +3,15 @@
 This guide will list and explain the available additional arguments when running DevilutionX. This will permit additional configurability when running the game.
 
 [[How to use arguments]](#HowToUse)
+
 [[Help and version]](#Help)
+
 [[Config path and files]](#ConfigDir)
+
 [[Game options]](#Game)
+
+[[Game selection](#Game-selection)
+
 [[Hellfire specific options]](#Hellfire)
 
 # [HowToUse]
@@ -29,6 +35,27 @@ Left click on the shotcut and select properties.
 Under shortcut tab, target field, after the path and executable add the desired arguments and paths.
 [example: `d:\games\diablo\devilution.exe -n -f --diablo`]
 Use the shortcut to start the game.
+
+
+
+## Linux:
+
+In a similar way you can integrate command line args in a bash file.
+
+Example:
+
+`DXPath="/mnt/SDCARD/DevilutionX"`
+
+`savedir="$DXPath/saves"`
+
+`configdir="$DXPath/config"`
+
+`mkdir -p "$savedir"`
+
+`mkdir -p "$configdir"`
+
+`$DXPath/devilutionx --data-dir "$DXPath" --save-dir "$savedir" --config-dir "$configdir"`
+
 
 
 
@@ -77,17 +104,36 @@ The game will run with fps counter in upper-left corner.
 The game will run in windowed mode.
 
 
+
+
+### `--verbose`
+Enable verbose logging
+
+### `--record <#>`
+Record a demo file
+
+### `--demo <#>`
+Play a demo file
+
+### `--timedemo`
+Disable all frame limiting during demo playback
+
+
+# [Game selection]
+
 ### `--spawn`
 The game will be forced to run in Diablo:spawn mode even if diabdat.mpq exist. This allow you to explore only the cathedral level with the warrior. It features all the limitations of the original diablo spawn.
-
-
-# [Hellfire]
-
 
 ### `--diablo`
 
 The game will run in Diablo mode even if Hellfire data files are present along diabdat.mpq in either current or specified data-dir.
 
+### `--hellfire`
+
+The game will run in Hellfire mode.
+
+
+# [Hellfire]
 
 ### `--nestart`
 

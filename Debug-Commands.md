@@ -6,14 +6,14 @@ At the moment there are:
 | Command      | Description                                                                                   |
 | ------------ | --------------------------------------------------------------------------------------------- |
 | help         | Prints help overview or help for a specific command.                                          |
-| give gold    | Fills the inventory with gold.                                                                |
-| give xp      | Levels the player up (min 1 level or {levels}).                                               |
+| givegold     | Fills the inventory with gold.                                                                |
+| givexp       | Levels the player up (min 1 level or {levels}).                                               |
 | setspells    | Set spell level to {level} for all spells.                                                    |
-| take gold    | Removes all gold from inventory.                                                              |
-| give quest   | Enable a given quest.                                                                         |
-| give map     | Reveal the map.                                                                               |
-| take map     | Hide the map.                                                                                 |
-| changelevel  | Moves to specifided {level} (use 0 for town).                                                 |
+| takegold     | Removes all gold from inventory.                                                              |
+| givequest    | Enable a given quest.                                                                         |
+| givemap      | Reveal the map.                                                                               |
+| takemap      | Hide the map.                                                                                 |
+| goto         | Moves to specifided {level} (use 0 for town).                                                 |
 | map          | Load a custom level (More info: https://github.com/diasurgical/devilutionX/pull/4567)         |
 | visit        | Visit a towner.                                                                               |
 | restart      | Resets specified {level}.                                                                     |

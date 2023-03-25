@@ -23,3 +23,27 @@ Default controller mappings (A/B/X/Y as in Nintendo layout, so the rightmost but
 For now, they can be re-mapped by changing `SourceX/controls` or by setting the `SDL_GAMECONTROLLERCONFIG` environment
 variable (see
 [SDL_GameControllerDB](https://github.com/gabomdq/SDL_GameControllerDB)).
+
+### How to change the default mapping? Case study - update PS5 controller so `A ○, B ×` -> `B ○, A ×` - this will become more natural for PS users.
+
+1. Plug in your controller, make sure it works in the game. Close the game. Run the game again with `--verbose` flag in order to see the  current controller mapping:
+
+```
+./devilutionx --verbose
+(...)
+2023-03-24 18:02:02.143 devilutionx[68996:3791527] INFO: Opened game controller with mapping:
+030000004c050000e60c000000016800,*,a:b0,b:b1,back:b4,dpdown:b12,dpleft:b13,dpright:b14,dpup:b11,guide:b5,leftshoulder:b9,leftstick:b7,lefttrigger:a4,leftx:a0,lefty:a1,rightshoulder:b10,rightstick:b8,righttrigger:a5,rightx:a2,righty:a3,start:b6,x:b2,y:b3,touchpad:b15,misc1:b16,platform:Mac OS X
+```
+
+2. Find out [config folder path](https://github.com/diasurgical/devilutionX/wiki/DevilutionX-diablo.ini-configuration-guide) specific for your OS - you will need to modify `diablo.ini` file there.
+
+3. Update `diablo.ini` with a copy of your current mapping, you can make changes there:
+
+```
+[Controller]
+Mapping=030000004c050000e60c000000016800,*,b:b0,a:b1,back:b4,dpdown:b12,dpleft:b13,dpright:b14,dpup:b11,guide:b5,leftshoulder:b9,leftstick:b7,lefttrigger:a4,leftx:a0,lefty:a1,rightshoulder:b10,rightstick:b8,righttrigger:a5,rightx:a2,righty:a3,start:b6,x:b2,y:b3,touchpad:b15,misc1:b16,platform:Mac OS X
+```
+
+Note that `a:b0,b:b1` was changed to `b:b0,a:b1` versus original. You can also make other changes you need.
+
+4. Restart the game normally, a new mapping should be in use.

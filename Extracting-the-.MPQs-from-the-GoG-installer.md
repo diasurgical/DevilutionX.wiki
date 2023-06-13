@@ -100,57 +100,22 @@ Windows: `copy c:\some\path\*.mpq c:\some\new\path\`
 
 # Android
 
-_Note: In Android 13, UserLAnd and File Manager + cannot be used this way due to restrictions on storage permissions.
-       If you have Android 13, skip ahead to the [Android 13](#android-13) instructions below._
+Login to GOG.com and download the offline installer: [setup_diablo_1.09_hellfire_v2_(30038).exe](https://www.gog.com/downloads/diablo/en1installer0)  
+Download and install [Inno Setup Extractor](https://play.google.com/store/apps/details?id=uk.co.armedpineapple.innoextract)  
 
-Open DevilutionX then close it  
-
-Login to GOG.com and download the [Diablo_Setup.exe](https://www.gog.com/downloads/diablo/en1installer0)  
-
-Download and Open [UserLAnd](https://play.google.com/store/apps/details?id=tech.ula&hl=en_US&gl=US)  
-Click Ubuntu to install and select terminal  
-Install innoextract  
-`sudo apt install innoextract`
-
-Download and Open [File Manager +](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager)  
-Go to Storage/Download  
-Copy or Move setup_diablo_1.09_hellfire_v2_(30038).exe to Storage/Android/Data/tech.ula/files/storage  
-(When opening the Data folder for the first time you will need to press OK and USE THIS FOLDER and ALLOW)  
-
-Go back to UserLAnd  
-Go to /storage/internal and extract the MPQs  
-`cd /storage/internal && innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`
-
-Go back to File Manager +  
-Copy or Move all MPQs to Storage/Android/data/org.diasurgical.devilutionx/files  
-
-Open DevilutionX
-
-## Android 13
-
-Login to GOG.com and download the [Diablo_Setup.exe](https://www.gog.com/downloads/diablo/en1installer0)  
-
-Download and install [Termux](https://termux.dev/en/) either using [F-Droid](https://f-droid.org/en/packages/com.termux/) or the APKs from their [GitHub releases](https://github.com/termux/termux-app/releases)  
-_DO NOT install the [deprecated](https://github.com/termux/termux-app#google-play-store-deprecated) version from the Google Play Store, as it will not work_  
-Open Termux, run the `termux-setup-storage` command, and grant permissions to access storage  
-Enter the `pkg install innoextract` command to install innoextract  
-
-Now run the following commands in Termux to extract the MPQ files to `/sdcard/DevilutionX`
-
-```
-mkdir /sdcard/DevilutionX
-cd /sdcard/DevilutionX
-innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq '/sdcard/Download/setup_diablo_1.09_hellfire_v2_(30038).exe'
-mv hellfire/h*.mpq ./
-rmdir hellfire
-```
+Run Inno Setup Extractor and follow the on-screen instructions  
+During step 1, select the offline installer you downloaded from GOG.com  
+During step 2, it is highly recommended to create a new folder to extract the files into so they can be easily cleaned up afterward  
 
 Locate the app icon for DevilutionX and long press to access additional options  
 Select the `Import Data` option from the list  
 ![Screenshot_20221029-104244](https://user-images.githubusercontent.com/9203145/198837841-077af944-9e9c-4620-b25d-e391ffe798b1.png)  
 
-In the file browser that appears, navigate to the DevilutionX directory and use the `Select All` option to import all the MPQ files at once  
-This may take a few seconds, the file browser will close automatically when the import complete  
+In the file browser that appears, navigate to the directory from step 2 of the Inno Setup Extractor and select `DIABDAT.MPQ`  
+This may take a few seconds, the file browser will close automatically when the import is complete  
+If you would like to play the Hellfire expansion, repeat this import process for the `hellfire.mpq`, `hfmonk.mpq`, `hfmusic.mpq`, and `hfvoice.mpq` files in the `hellfire` subdirectory  
+![image](https://github.com/diasurgical/devilutionX/assets/9203145/eef5ff32-8bce-4bd4-bab5-12cf6e51897a) ![image](https://github.com/diasurgical/devilutionX/assets/9203145/70dfa1c0-7f1a-41fe-b4c1-497f9e37891a)
+
 Open DevilutionX to start playing  
 
 _Note: The import process copies the MPQ files into external storage for the DevilutionX app.

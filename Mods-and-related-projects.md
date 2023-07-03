@@ -53,6 +53,7 @@ YouTube video:
 [![Rogue-like game play video](https://img.youtube.com/vi/3p9j7j2SVOA/0.jpg)](https://www.youtube.com/watch?v=3p9j7j2SVOA "Rogue-like game play video")
 
 # Quality-of-Life and Extension patches
+**NOTE**: All of these are based on earlier versions of DevilutionX and cannot be easily combined with the current release.
 
 ## Per-pixel lighting
 

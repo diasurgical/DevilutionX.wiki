@@ -24,7 +24,7 @@ For now, they can be re-mapped by changing `SourceX/controls` or by setting the 
 variable (see
 [SDL_GameControllerDB](https://github.com/gabomdq/SDL_GameControllerDB)).
 
-### How to change the default mapping? Case study - update PS5 controller so `A ○, B ×` -> `B ○, A ×` - this will become more natural for PS users.
+### [Before v1.5] How to change the default mapping? Case study - update PS5 controller so `A ○, B ×` -> `B ○, A ×` - this will become more natural for PS users.
 
 1. Plug in your controller, make sure it works in the game. Close the game. Run the game again with `--verbose` flag in order to see the  current controller mapping:
 
@@ -47,3 +47,20 @@ Mapping=030000004c050000e60c000000016800,*,b:b0,a:b1,back:b4,dpdown:b12,dpleft:b
 Note that `a:b0,b:b1` was changed to `b:b0,a:b1` versus original. You can also make other changes you need.
 
 4. Restart the game normally, a new mapping should be in use.
+
+### [After v1.5] How to change the default mapping? Case study - update PS5 controller so `A ○, B ×` -> `B ○, A ×` - this will become more natural for PS users.
+
+Will likely be the same for PS4.
+
+1. Find out [config folder path](https://github.com/diasurgical/devilutionX/wiki/DevilutionX-diablo.ini-configuration-guide) specific for your OS - you will need to modify `diablo.ini` file there.
+
+2. Update the following section with Play Station controller mapping:
+
+```
+[Padmapping]
+(...)
+PrimaryAction=A
+SecondaryAction=Y
+SpellAction=X
+CancelAction=B
+```

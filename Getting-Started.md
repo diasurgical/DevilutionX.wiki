@@ -1,6 +1,9 @@
 ### [Installing](https://github.com/diasurgical/devilutionX/wiki/Installing)
 This section provides detailed instructions on how to install DevilutionX across various platforms. Whether you're using Windows, macOS, or Linux, this guide will help you get the game up and running, ensuring you have all the necessary files and configurations in place.
 
+### [Launching with Additional Arguments](https://github.com/diasurgical/devilutionX/wiki/Launching-with-Additional-Arguments)
+This page provides detailed instructions on how to launch DevilutionX with additional command-line arguments to customize your gameplay experience. It explains the different methods for applying these arguments on Windows and Linux, including using batch files, shortcuts, and bash scripts. The guide also covers various arguments you can use to modify game settings, such as skipping intro videos, enabling FPS counters, and configuring save and config directories. Whether you want to streamline your launch process or tweak specific game parameters, this guide has you covered.
+
 ### [Keyboard Controls](https://github.com/diasurgical/devilutionX/wiki/Keyboard-Controls)
 Discover the default keyboard controls for DevilutionX, along with additional shortcuts and key combinations to enhance your gameplay experience. This section covers everything from basic movement to advanced interactions, making it easy to navigate the game using your keyboard.
 

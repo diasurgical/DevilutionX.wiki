@@ -7,7 +7,7 @@ This wiki is your go-to resource for in-depth documentation, guides, and communi
 ### [Getting Started](https://github.com/diasurgical/devilutionX/wiki/Getting-Started)
 The Getting Started section is your gateway to setting up and playing DevilutionX. Whether you're a newcomer or a seasoned player, this guide provides comprehensive instructions for installing the game on various platforms, configuring your setup with additional launch arguments, and customizing your controls. It covers everything from keyboard and controller mappings to multiplayer setup and running the game on RetroPie. This is your one-stop resource for getting DevilutionX up and running smoothly and enhancing your gameplay experience.
 
-### [Features (Under Construction)](https://github.com/diasurgical/devilutionX/wiki/Features)
+### [Features](https://github.com/diasurgical/devilutionX/wiki/Features)
 Explore the features and improvements DevilutionX brings to the original Diablo and Hellfire games.
 
 ### [Modding Guide](https://github.com/diasurgical/devilutionX/wiki/Modding)

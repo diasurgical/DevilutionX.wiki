@@ -1,5 +1,3 @@
-# Mods
-
 This is a list of known mods to Devilution/DevilutionX. Feel free to extend it by sending a PR.
 
 ## Infernity [Devilution mod - Windows only]

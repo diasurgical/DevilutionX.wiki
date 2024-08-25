@@ -1,4 +1,3 @@
-# Launching with Additional Arguments
 
 This guide explains how to use additional arguments when running DevilutionX, providing extra configurability for your gameplay experience.
 

@@ -2,13 +2,6 @@
 
 This guide explains how to use additional arguments when running DevilutionX, providing extra configurability for your gameplay experience.
 
-- [How to Use Arguments](#HowToUse)
-- [Help and Version](#Help)
-- [Config Path and Files](#ConfigDir)
-- [Game Options](#Game)
-- [Game Selection](#GameSelection)
-- [Hellfire Specific Options](#Hellfire)
-
 ---
 
 # How to Use Arguments

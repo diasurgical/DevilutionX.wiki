@@ -9,3 +9,6 @@ If you prefer using a game controller, this section outlines the default control
 
 ### [Multiplayer](https://github.com/diasurgical/devilutionX/wiki/Multiplayer)
 Learn how to set up and play multiplayer games in DevilutionX. This section explains the different multiplayer modes available, such as ZeroTier, Client-Server (TCP), and Loopback, and provides guidance on configuring your network settings for a smooth multiplayer experience.
+
+### [Setting Up DevilutionX on Retropie](https://github.com/diasurgical/devilutionX/wiki/Retropie)
+This guide walks you through the process of setting up DevilutionX on a Raspberry Pi using a networked Windows machine. It covers everything from preparing the necessary directories and files to configuring execution rights and dependencies on your Raspberry Pi. The guide also includes steps for setting up the game to run from the Ports menu in RetroPie and provides troubleshooting tips for common issues. Whether you're a seasoned RetroPie user or new to the platform, this guide will help you get DevilutionX up and running on your Raspberry Pi smoothly.

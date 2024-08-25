@@ -1,0 +1,1 @@
+### [Summary of Changes in DevilutionX](https://github.com/diasurgical/devilutionX/wiki/Summary-of-Changes-in-DevilutionX-from-Diablo)

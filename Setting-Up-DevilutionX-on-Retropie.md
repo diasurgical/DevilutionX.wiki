@@ -1,4 +1,4 @@
-# Setting up devilutionX using a Windows machine networked to your Pie
+# Setting up DevilutionX using a Windows PC networked to your Retropie
 
 ## Ports Directory
 

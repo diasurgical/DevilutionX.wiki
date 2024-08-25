@@ -1,14 +1,11 @@
 ### [Installing](https://github.com/diasurgical/devilutionX/wiki/Installing)
 This section provides detailed instructions on how to install DevilutionX across various platforms. Whether you're using Windows, macOS, or Linux, this guide will help you get the game up and running, ensuring you have all the necessary files and configurations in place.
-[Keyboard Controls](https://github.com/diasurgical/devilutionX/wiki/Keyboard-Controls)
 
 ### [Keyboard Controls](https://github.com/diasurgical/devilutionX/wiki/Keyboard-Controls)
 Discover the default keyboard controls for DevilutionX, along with additional shortcuts and key combinations to enhance your gameplay experience. This section covers everything from basic movement to advanced interactions, making it easy to navigate the game using your keyboard.
-[Game Controller Scheme](https://github.com/diasurgical/devilutionX/wiki/Game-Controller-Scheme)
 
 ### [Game Controller Scheme](https://github.com/diasurgical/devilutionX/wiki/Game-Controller-Scheme)
 If you prefer using a game controller, this section outlines the default controller mappings for DevilutionX. It covers the basic controls for movement, combat, and menu navigation, as well as how to customize the controller layout to better suit your playstyle.
-[Multiplayer](https://github.com/diasurgical/devilutionX/wiki/Multiplayer)
 
 ### [Multiplayer](https://github.com/diasurgical/devilutionX/wiki/Multiplayer)
 Learn how to set up and play multiplayer games in DevilutionX. This section explains the different multiplayer modes available, such as ZeroTier, Client-Server (TCP), and Loopback, and provides guidance on configuring your network settings for a smooth multiplayer experience.

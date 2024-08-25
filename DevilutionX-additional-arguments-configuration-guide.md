@@ -1,140 +1,137 @@
-# Welcome to DevilutionX guide on how to run the game with additional arguments!
+# Launching with Additional Arguments
 
-This guide will list and explain the available additional arguments when running DevilutionX. This will permit additional configurability when running the game.
+This guide explains how to use additional arguments when running DevilutionX, providing extra configurability for your gameplay experience.
 
-[[How to use arguments]](#HowToUse)
+- [How to Use Arguments](#HowToUse)
+- [Help and Version](#Help)
+- [Config Path and Files](#ConfigDir)
+- [Game Options](#Game)
+- [Game Selection](#GameSelection)
+- [Hellfire Specific Options](#Hellfire)
 
-[[Help and version]](#Help)
+---
 
-[[Config path and files]](#ConfigDir)
+# How to Use Arguments
 
-[[Game options]](#Game)
+## Windows
 
-[[Game selection](#Game-selection)
+To apply these settings when starting the game on Windows, you have a few options:
 
-[[Hellfire specific options]](#Hellfire)
+### Using a Batch File
 
-# [HowToUse]
-## Windows:
-To apply these settings when starting the game under windows you have few options.
+1. **Create a Text File**: In your DevilutionX folder, create a new text file.
+2. **Enter Commands**: Open the file in a text editor and enter the name of the DevilutionX executable followed by the desired arguments. For example:
 
+`devilutionx.exe --data-dir "C:\DevilutionX" --save-dir "C:\DevilutionX\Saves"`
 
-### CMD / BAT file
+3. **Save the File**: Save the file and then rename its extension from .txt to .bat.
+4. **Run the Script**: Double-click the .bat file to start the game with the specified arguments.
 
-Create text file in you `devilutionX folder`
-Open it and enter the name of the DevilutionX executable followed by argument and parameter. [example: `devilutionx --data-dir d:\games\diablo`]
-Save the file and rename its extension to .cmd
-Use it to start the game.
-Optionally you can create a shortcut to that file .
+### Using a Shortcut
 
+1. Right-click on the DevilutionX executable and select "Create Shortcut."
+2. Right-click on the shortcut and select "Properties."
+3. Under the "Shortcut" tab, in the "Target" field, add the desired arguments and paths after the path to the executable. For example:
 
-### Shortcut file
+`C:\DevilutionX\devilutionx.exe -n -f --diablo`
 
-When in DevilutionX left click on the executable and select create shortcut
-Left click on the shotcut and select properties.
-Under shortcut tab, target field, after the path and executable add the desired arguments and paths.
-[example: `d:\games\diablo\devilution.exe -n -f --diablo`]
-Use the shortcut to start the game.
+4. Use the shortcut to start the game.
 
+## Linux
 
-
-## Linux:
-
-In a similar way you can integrate command line args in a bash file.
+You can similarly integrate command-line arguments into a bash file. 
 
 Example:
 
-`DXPath="/mnt/SDCARD/DevilutionX"`
+```bash
+DXPath="/mnt/SDCARD/DevilutionX"
+savedir="$DXPath/saves"
+configdir="$DXPath/config"
+mkdir -p "$savedir"
+mkdir -p "$configdir"
+$DXPath/devilutionx --data-dir "$DXPath" --save-dir "$savedir" --config-dir "$configdir"
+```
 
-`savedir="$DXPath/saves"`
+---
 
-`configdir="$DXPath/config"`
+# Help and Version
 
-`mkdir -p "$savedir"`
+`-h`, `--help`
 
-`mkdir -p "$configdir"`
+Displays a help screen that briefly explains the available arguments and then terminates.
 
-`$DXPath/devilutionx --data-dir "$DXPath" --save-dir "$savedir" --config-dir "$configdir"`
+`--version`
 
+Displays the game version and then terminates.
 
+---
 
+# Config Path and Files
 
+`--data-dir <path>`
 
+Specifies the folder path where the game will search for data files (diabdat.mpq, hellfire.mpq, etc.). This argument is used for both Diablo and Hellfire. Ensure that all necessary `.mpq` files are in the specified directory.
 
-### The following paragraphs will explain the arguments and their effects:
+`--save-dir <path>`
 
-# [Help]
+Specifies the folder where game saves will be stored. May require administrator permissions to save in certain directories.
 
+`--config-dir <path>`
 
-### `-h, --help`
-The game will run and show a text help screen that briefly explains the arguments and then will terminate.
+Specifies the folder where the `diablo.ini` configuration file will be searched for or created if it doesn't exist. May require administrator permissions to write to certain directories.
 
+---
 
-### `--version`
-The game will run and show a text help screen that gives the game version and then will terminate.
+# Game Options
 
+`-n`
 
-# [ConfigDir]
+Skips all intro videos.
 
+`-f`
 
-### `--data-dir`
-The game will run searching for the data files (diabdat.mpq, hellfire.mpq, etc.) in the specified folder path. This argument is used for both Diablo and Hellfire. This means that if you wish to play Hellfire, its .mpq  files must be located in the same path as diabdat.mpq.
+Displays the FPS counter in the upper-left corner of the screen.
 
+`-x`
 
-### `--save-dir `          
-The game will run and use the specified path after the argument as a save folder. Might need to be run with administrator permissions to be able to save in the desired path.
+Runs the game in windowed mode.
 
+`--verbose`
 
-### `--config-dir`
-The game will run looking in the specified folder for the diablo.ini configuration file. If the file doesn’t exist one will be created. Might need administrator permissions to write in the desired folder.
+Enables verbose logging.
 
+`--record <#>`
 
-# [Game]
+Records a demo file.
 
+`--demo <#>`
 
-### `-n`
-The game will skip all intro videos
+Plays a demo file.
 
+`--timedemo`
 
-### `-f`
-The game will run with fps counter in upper-left corner.
+Disables all frame limiting during demo playback.
 
+---
 
-### `-x`
-The game will run in windowed mode.
+# Game Selection
 
+`--spawn`
 
+Forces the game to run in Diablo: Spawn mode, even if diabdat.mpq is present. This mode allows exploration of only the cathedral level with the warrior, featuring all the original limitations of Diablo: Spawn.
 
+`--diablo`
 
-### `--verbose`
-Enable verbose logging
+Forces the game to run in Diablo mode, even if Hellfire data files are present.
 
-### `--record <#>`
-Record a demo file
+`--hellfire`
 
-### `--demo <#>`
-Play a demo file
+Forces the game to run in Hellfire mode.
 
-### `--timedemo`
-Disable all frame limiting during demo playback
+---
 
+# Hellfire Specific Options
 
-# [Game selection]
+`--nestart`
 
-### `--spawn`
-The game will be forced to run in Diablo:spawn mode even if diabdat.mpq exist. This allow you to explore only the cathedral level with the warrior. It features all the limitations of the original diablo spawn.
-
-### `--diablo`
-
-The game will run in Diablo mode even if Hellfire data files are present along diabdat.mpq in either current or specified data-dir.
-
-### `--hellfire`
-
-The game will run in Hellfire mode.
-
-
-# [Hellfire]
-
-### `--nestart`
-
-The game will use an alternative palette for the Hellfire’s nest tileset. This option is similar to the command.txt from the original expansion.
+Uses an alternative palette for Hellfire's nest tileset, similar to the command.txt option in the original expansion.

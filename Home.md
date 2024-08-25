@@ -7,7 +7,7 @@ This wiki is your go-to resource for in-depth documentation, guides, and communi
 ### [Getting Started](https://github.com/diasurgical/devilutionX/wiki/Getting-Started)
 A detailed guide on how to install and configure DevilutionX on various platforms, including tips for troubleshooting common issues.
 
-### [Features](https://github.com/diasurgical/devilutionX/wiki/Features)
+### [Features (Under Construction)](https://github.com/diasurgical/devilutionX/wiki/Features)
 Explore the features and improvements DevilutionX brings to the original Diablo and Hellfire games.
 
 ### [Modding Guide](https://github.com/diasurgical/devilutionX/wiki/Modding)
@@ -16,7 +16,7 @@ Interested in creating mods for DevilutionX? This section covers everything you 
 ### [Contributing to DevilutionX](https://github.com/diasurgical/devilutionX/wiki/Contributing)
 Learn how you can contribute to the project, whether through code, documentation, or other means. We welcome contributions of all kinds!
 
-### [FAQ and Troubleshooting](https://github.com/diasurgical/devilutionX/wiki/FAQ)
+### [FAQ and Troubleshooting (Under Construction)](https://github.com/diasurgical/devilutionX/wiki/FAQ)
 Find answers to frequently asked questions, as well as solutions to common problems players encounter.
 
 ## Community and Support

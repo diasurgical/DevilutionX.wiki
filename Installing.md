@@ -72,6 +72,15 @@ Note that Inno Setup Extractor is only available for Android 8+ and the Import D
 
 </details>
 
+<details><summary>OpenBSD</summary>
+
+- Copy the MPQ files to the folder containing the DevilutionX application, or to the data folder `~/.local/share/diasurgical/devilution/`
+- To install from packages, run one of these commands:
+  `pkg_add devilutionx`
+- Run `devilutionx`
+
+</details>
+
 <details><summary>iOS & iPadOS</summary>
 
 Certain sideloading applications exist which can let you install IPA packages to your device such as AltStore (https://altstore.io/) and Sideloadly (https://sideloadly.io/). Using such a sideloading application, install the .ipa file to your iDevice.

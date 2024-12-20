@@ -32,7 +32,7 @@ ZeroTier configuration is stored in the DevilutionX configuration directory (`--
 
 DevilutionX has built-in TCP/IP support which only requires the host to expose a single TCP port to play the game with others. This mode is ideal for playing with others on a local area network where firewalls may be less of a concern, but it can also be used to play over the internet.
 
-*By default, the game will use port 6112. See [diablo.ini Network section](https://github.com/diasurgical/devilutionX/wiki/DevilutionX-diablo.ini-configuration-guide#Network) for configuration options.*
+*By default, the game will use port 6112. See [diablo.ini Network section](https://github.com/diasurgical/devilutionX/wiki/Config-File#network) for configuration options.*
 
 When joining a game on a local area network, you will need to use the internal IP address of the host system in order to connect. Usually, this IP address exists in the form 192.168.X.X and can be found using the `ipconfig` tool on Windows operating systems.
 

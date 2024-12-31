@@ -13,8 +13,7 @@ The options are divided into sections, where each adjustment comes with an indiv
 Setting a value outside the allowed parameters will cause the game to ignore the setting and use the built-in defaults.
 The values below are the defaults as the game generates the file.
 
-[[Diablo]](#Diablo)
-[[Hellfire]](#Hellfire)
+[[StartUp]](#StartUp)
 [[Audio]](#Audio)
 [[Graphics]](#Graphics)
 [[Game]](#Game)
@@ -22,18 +21,26 @@ The values below are the defaults as the game generates the file.
 [[Controller]](#Controller)
 [[Language]](#Language)
 
+# [StartUp]
+### `Game=0`
+0=Ask Game Mode Selection, 1=Hellfire, 2=Diablo;
+Sets the launching game mode
 
-# [Diablo]
-### `Intro=1`
+### `Shareware=0`
 0=disabled, 1=enabled;
-Enable/disable Intro cinematic.
+Restricted to Shareware mode
 
-
-# [Hellfire]
-### `Intro=1`
+### `Diablo Intro=1`
 0=disabled, 1=enabled;
-Enable/disable Intro cinematic.
+Enable/disable Diablo game mode Intro cinematic.
 
+### `Hellfire Intro=1`
+0=disabled, 1=enabled;
+Enable/disable Hellfire game mode Intro cinematic.
+
+### `Splash=2`
+0=None, 1=Title only, 2=Logo and Title;
+Splash screen options.
 
 # [Audio]
 ### `Sound Volume=0`

@@ -60,7 +60,7 @@ Extracts installers created by Inno Setup 1.2.10 to 6.0.2
 
 ## Get information about the GOG Diablo installer
 
-In a terminal, run the following command: `innoextract --info 'setup_diablo_1.09_hellfire_v2_(30038).exe'` (adjust file name as appropriate)
+In a terminal, run the following command: `innoextract --info 'setup_diablo_1.09_hellfire_v4_(78466).exe'` (adjust file name as appropriate)
 
 This should return:
 
@@ -78,9 +78,9 @@ Setup is not passworded!
 
 ## Extract DIABDAT.MPQ and the four Hellfire .MPQs from the installer
 
-Linux: `innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`  
+Linux: `innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v4_(78466).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`  
 
-Windows: `innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq setup_diablo_1.09_hellfire_v2_(30038).exe && move hellfire\h*.mpq .\ && rmdir hellfire`  
+Windows: `innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq setup_diablo_1.09_hellfire_v4_(78466).exe && move hellfire\h*.mpq .\ && rmdir hellfire`  
 
 ```  
 Extracting "Diablo + Hellfire" - setup data version 5.6.2 (unicode)  
@@ -100,7 +100,7 @@ Windows: `copy c:\some\path\*.mpq c:\some\new\path\`
 
 # Android
 
-Login to GOG.com and download the offline installer: [setup_diablo_1.09_hellfire_v2_(30038).exe](https://www.gog.com/downloads/diablo/en1installer0)  
+Login to GOG.com and download the offline installer: [setup_diablo_1.09_hellfire_v4_(78466).exe](https://www.gog.com/downloads/diablo/en1installer0)  
 Download and install [Inno Setup Extractor](https://play.google.com/store/apps/details?id=uk.co.armedpineapple.innoextract)  
 
 Run Inno Setup Extractor and follow the on-screen instructions  
@@ -133,11 +133,11 @@ Install innoextract
 
 Open the iOS Files app  
 Go to your Downloads folder
-Copy or Move setup_diablo_1.09_hellfire_v2_(30038).exe to iSH > root
+Copy or Move setup_diablo_1.09_hellfire_v4_(78466).exe to iSH > root
 
 Go back to iSH  
 Extract the MPQs  
-`innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v2_(30038).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`
+`innoextract -I DIABDAT.MPQ -I hellfire.mpq -I hfmonk.mpq -I hfmusic.mpq -I hfvoice.mpq 'setup_diablo_1.09_hellfire_v4_(78466).exe' && mv hellfire/h*.mpq ./ && rmdir hellfire`
 
 Go back to Files  
 Copy or Move all MPQs to On My iPhone > DevilutionX

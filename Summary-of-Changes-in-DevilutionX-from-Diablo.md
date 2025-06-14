@@ -1,4 +1,4 @@
-*[Jarulf’s Guide](http://www.bigd-online.com/JG/JGFrame.html) chapters shown in [square brackets]*
+*[Jarulf’s Guide](https://web.archive.org/web/20211216000334/http://www.bigd-online.com/JG/JGFrame.html) chapters shown in [square brackets]*
 
 # Engine
    * [9] multiplayer TCP/IP support

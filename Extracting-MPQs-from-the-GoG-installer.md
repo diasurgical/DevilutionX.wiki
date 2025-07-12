@@ -94,7 +94,9 @@ Done.
 
 ## Copy the extracted MPQs to the required location  
 
-Linux: `cp /some/path/*.mpq /some/new/path/`  
+Linux: `cp /some/path/*.mpq /some/new/path/` `cp /some/path/*.MPQ /some/new/path/`
+* Arch variants: when using AUR repository, default location for .mpq files is `~/.local/share/diasurgical/devilution/`
+
 macOS: `cp *.[mM][pP][qQ] ~/Library/Application\ Support/diasurgical/devilution`  
 Windows: `copy c:\some\path\*.mpq c:\some\new\path\`  
 

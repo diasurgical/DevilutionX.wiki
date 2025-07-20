@@ -59,7 +59,7 @@
       * [2.1.4] fix player base block resetting to 0 after loading a save game
       * [4.1.3] prevent golems from fighting each other
       * [4.1.3] Flash only dealing 10% damage in some directions
-      * [4.1.3] Mana Shield's damage reduction becomes more effective with increasing spell level, starting at 0% at level 1 and capping at 33% at level 7
+      * [4.1.3] Mana Shield's damage reduction becomes more effective with increasing spell level, starting at 4.8% at level 1 and capping at 33.3% at level 7
       * [6.1.1] player becoming immune to stun while using Mana Shield at low health
       * [6.1.6] fix missiles hitting multiple times
       * monsters and players are no longer immune to missiles when moving horizontally

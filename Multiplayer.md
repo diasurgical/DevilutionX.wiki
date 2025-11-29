@@ -24,7 +24,7 @@ ZeroTier games are not hosted on any server, nor are they hosted by any particul
 
 ZeroTier configuration is stored in the DevilutionX configuration directory (`--config-dir`). This configuration directory contains your device's ZeroTier network address. You will not be able to run multiple clients from the same device using the same ZeroTier configuration. For more information about how to change your configuration directory, see: https://github.com/diasurgical/devilutionX/wiki/Config-File).
 
-**Router Configuration Tips:** The ZeroTier client uses a variety of hole-punching techniques to establish communications over the physical network to achieve the most efficient routes possible between peers on the ZeroTier network. On most physical networks, one or more of these techniques should be viable to enable peers to communicate with each other without the need for any external configuration. For more information, visit https://zerotier.atlassian.net/wiki/spaces/SD/pages/6815768/Router+Configuration+Tips.
+**Router Configuration Tips:** The ZeroTier client uses a variety of hole-punching techniques to establish communications over the physical network to achieve the most efficient routes possible between peers on the ZeroTier network. On most physical networks, one or more of these techniques should be viable to enable peers to communicate with each other without the need for any external configuration. For more information, visit https://docs.zerotier.com/routertips/.
 
 **Technical Information:** The ZeroTier Protocol Design Whitepaper provides a high-level technical overview describing how the protocol works and what it's designed to do. To read the whitepaper, visit https://docs.zerotier.com/zerotier/manual/.
 

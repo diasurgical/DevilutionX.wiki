@@ -43,10 +43,7 @@ If you need a specialized review, you can find our key contributors here. Feel f
 
 | Area of Specialty | GitHub Handle | Discord Tag |
 | :--- | :--- | :--- |
-| **Graphics & Rendering** | [@GfxExpert](https://github.com/example) | `GfxGuru#1234` |
-| **Networking & Multiplayer** | [@NetWizard](https://github.com/example) | `LagFree#5678` |
-| **Save Games & Core Logic** | [@DataMaster](https://github.com/example) | `SaveState#9012` |
-| **Asset Pipeline / CLX** | [@AssetKing](https://github.com/example) | `SpriteLord#3456` |
-
+| **Compiling & Building** | [@StephenCWills](https://github.com/StephenCWills) | `staphen` |
+| **All knowing** | [@AJenbo](https://github.com/AJenbo) | `AJenbo` |
 
 _“A project is only as strong as its contributors. Thank you for helping us keep Diablo 1 alive and better than ever!”_

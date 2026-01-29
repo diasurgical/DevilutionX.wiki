@@ -41,9 +41,23 @@ Contributors are trusted members of the community with write access. Your role i
 ## 👥 Specialist Directory
 If you need a specialized review, you can find our key contributors here. Feel free to @mention them in your PR or ping them on Discord.
 
+## 👥 Specialist Directory
+
+If you need a specialized review, you can find our key contributors and the core `hellspawn` team here. Feel free to @mention them in your PR or ping them on the Discord in `#development`.
+
 | Area of Specialty | GitHub Handle | Discord Tag |
 | :--- | :--- | :--- |
-| **Compiling & Building** | [@StephenCWills](https://github.com/StephenCWills) | `staphen` |
-| **All knowing** | [@AJenbo](https://github.com/AJenbo) | `AJenbo` |
+| **Project Owner / Lead** | [@AJenbo](https://github.com/AJenbo) | `AJenbo` |
+| **Tooling & Asset Pipeline** | [@glebm](https://github.com/glebm) | `glebm` |
+| **Multiplayer & Networking** | [@isage](https://github.com/isage) | `` |
+| **Gameplay Logic & Bugs** | [@ephphatha](https://github.com/ephphatha) | `` |
+| **UI & UX Design** | [@seritools](https://github.com/seritools) | `` |
+| **Admin & Core Infrastructure**| [@StephenCWills](https://github.com/StephenCWills) | `staphen` |
+| **Performance & Optimization**| [@qndel](https://github.com/qndel) | `qndel` |
+| **Platform Ports (Android/etc)**| [@obligaron](https://github.com/obligaron) | `` |
+| **System & Stability** | [@savagesteel](https://github.com/savagesteel) | `` |
+| **Reverse Engineering** | [@nomdenom](https://github.com/nomdenom) | `` |
+| **Original Decomp / PSX** | [@galaxyhaxz](https://github.com/galaxyhaxz) | `` |
+| **Triage & PR Management** | [@strich](https://github.com/strich) | `strich` |
 
 _“A project is only as strong as its contributors. Thank you for helping us keep Diablo 1 alive and better than ever!”_

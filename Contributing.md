@@ -39,9 +39,6 @@ Contributors are trusted members of the community with write access. Your role i
 - **Version Management**: For standard bug fixes and QoL improvements, merging directly to master is the default. Major architectural changes should be discussed with the project owners first.
 
 ## 👥 Specialist Directory
-If you need a specialized review, you can find our key contributors here. Feel free to @mention them in your PR or ping them on Discord.
-
-## 👥 Specialist Directory
 
 If you need a specialized review, you can find our key contributors and the core `hellspawn` team here. Feel free to @mention them in your PR or ping them on the Discord in `#development`.
 

@@ -1,1 +1,1 @@
-We LOVE Diablo!!!
+A project is only as strong as its contributors. Thank you for helping us keep Diablo 1 alive and better than ever!

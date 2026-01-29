@@ -45,20 +45,16 @@ If you need a specialized review, you can find our key contributors here. Feel f
 
 If you need a specialized review, you can find our key contributors and the core `hellspawn` team here. Feel free to @mention them in your PR or ping them on the Discord in `#development`.
 
-| Area of Specialty | GitHub Handle | Discord Tag |
-| :--- | :--- | :--- |
-| **Project Owner / Lead** | [@AJenbo](https://github.com/AJenbo) | `AJenbo` |
-| **Original Decomp / PSX** | [@galaxyhaxz](https://github.com/galaxyhaxz) | `` |
-| **Core Maintainer** | [@glebm](https://github.com/glebm) | `glebm` |
-| **Core Maintainer** | [@isage](https://github.com/isage) | `` |
-| **Core Maintainer** | [@ephphatha](https://github.com/ephphatha) | `` |
-| **Core Maintainer** | [@seritools](https://github.com/seritools) | `` |
-| **Core Maintainer**| [@StephenCWills](https://github.com/StephenCWills) | `staphen` |
-| **Core Maintainer**| [@qndel](https://github.com/qndel) | `qndel` |
-| **Core Maintainer**| [@obligaron](https://github.com/obligaron) | `` |
-| **Core Maintainer** | [@savagesteel](https://github.com/savagesteel) | `` |
-| **Core Maintainer** | [@nomdenom](https://github.com/nomdenom) | `` |
-| **Maintainer** | [@yuripourre](https://github.com/strich) | `yuripourre` |
-| **Triage** | [@strich](https://github.com/strich) | `strich` |
+| Area of Specialty            | GitHub Handle                                      | Discord Tag     |
+| :---                         | :---                                               | :---            |
+| **Project Owner / Lead**     | [@AJenbo](https://github.com/AJenbo)               | `AJenbo`        |
+| **C++ Guru / Handhelds**     | [@glebm](https://github.com/glebm)                 | `glebm`         |
+| **SDL / PS Vita**            | [@isage](https://github.com/isage)                 | `sarcastic_cat` |
+| **Random Number Generation** | [@ephphatha](https://github.com/ephphatha)         | `ephphatha`     |
+| **Networking / 3DS**         | [@StephenCWills](https://github.com/StephenCWills) | `staphen`       |
+| **QoL / Bugfixes**           | [@qndel](https://github.com/qndel)                 | `qndel`         |
+| **Animations**               | [@obligaron](https://github.com/obligaron)         | `obligaron`     |
+| **Maintainer**               | [@yuripourre](https://github.com/strich)           | `yuripourre`    |
+| **Triage**                   | [@strich](https://github.com/strich)               | `strich`        |
 
 _“A project is only as strong as its contributors. Thank you for helping us keep Diablo 1 alive and better than ever!”_

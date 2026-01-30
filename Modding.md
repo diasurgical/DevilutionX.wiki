@@ -1,16 +1,21 @@
 This page and the linked branch with changes to the source code of DevilutionX are intended to serve as a guide for creating mods.
 
-Version 1.6.0+
+Requires version 1.6.0+
 
 ### Simple mods (textdata mods)
 
 During the development some of the game data were extracted to tsv files. Those files represent spreadsheets where columns are separated by TAB (\t). If the changes you want to make in the game are handled by those files the process is straightforward.
 
+Where is the <PrefPath> folder?
+- Windows: `%APPDATA%\diasurgical\devilutionx\`
+- Linux: `~/.local/share/diasurgical/devilutionx/`
+
 You must follow the steps:
 
-- Create a folder for your mod (inside: assets/lua/mods) at the same directory as the devilutionx binary
+- Create a folder for your mod (inside: mods) at the directory `<PrefPath>`
 - Create a init.lua file
 - Add your mod logic
+- Enable the mod in-game (Settings -> Mods)
 
 #### Example - Wirt in Town
 For example, let's create a mod to move Wirt to the town:
@@ -19,6 +24,22 @@ For example, let's create a mod to move Wirt to the town:
 - Create a folder for your mod e.g: `wirt_in_town` (inside the folders: `asset/lua/mods`)
 - Create a folder for the `txtdata` and a folder `towners` inside it
 - Create a file called towners.tsv
+- Enable the mod in the settings
+
+The file structure should look like this:
+
+```
+<PrefPath>/mods/wirt_in_town/
+├── lua/
+│   └── mods/
+│       └── wirt_in_town/
+│           └── init.lua
+└── txtdata/
+    └── towners/
+        └── towners.tsv
+```
+
+<img width="640" height="480" alt="Screenshot From 2026-01-30 11-54-49" src="https://github.com/user-attachments/assets/99320afc-5715-43c3-9778-58f20b98ccb8" />
 
 ### Binary mods
 The following is a list of the bare minimum changes that need to be made in order to create a mod and compile a functioning build for Windows.

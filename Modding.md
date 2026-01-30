@@ -54,7 +54,7 @@ The main flow of the lua mod is:
 
 In the code, there are a lot of places where a lua event is triggered. They look like this:
 
-```
+```cpp
 LuaEvent("StoreOpened", "adria");
 ```
 
@@ -77,7 +77,7 @@ That's when your mod actually do something. When your mod receives a lua event i
 
 ### Example - Adria Refill Mana
 
-```
+```lua
 -- Adria Refills Mana Mod
 -- When you visit Adria's shop, your mana is restored to full.
 

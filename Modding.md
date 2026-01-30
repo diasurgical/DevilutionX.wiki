@@ -2,13 +2,13 @@ This page and the linked branch with changes to the source code of DevilutionX a
 
 Requires version 1.6.0+
 
-### Simple mods (textdata mods)
+## Simple mods (textdata mods)
 
-During the development some of the game data were extracted to tsv files. Those files represent spreadsheets where columns are separated by TAB (\t). If the changes you want to make in the game are handled by those files the process is straightforward.
+This is the simplest way to create a mod. The main advantage is that you can quickly create mods even without programming knowledge, the disadvantage is you can only change attributes that are available into the .tsv files (Those files represent spreadsheets where columns are separated by TAB `\t`).
 
-Where is the <PrefPath> folder?
-- Windows: `%APPDATA%\diasurgical\devilutionx\`
-- Linux: `~/.local/share/diasurgical/devilutionx/`
+- [List of .tsv files](https://github.com/diasurgical/DevilutionX/tree/master/assets/txtdata)
+
+Making changes to the .tsv files is straightforward, you can use any spritesheet editor for that or even use Notepad. You must find the .tsv file you want to modify, download it, modify it and follow the process below.
 
 You must follow the steps:
 
@@ -17,7 +17,7 @@ You must follow the steps:
 - Add your mod logic
 - Enable the mod in-game (Settings -> Mods)
 
-#### Example - Wirt in Town
+### Example - Wirt in Town
 For example, let's create a mod to move Wirt to the town:
 
 - Download the devilution binary
@@ -41,7 +41,85 @@ The file structure should look like this:
 
 <img width="640" height="480" alt="Screenshot From 2026-01-30 11-54-49" src="https://github.com/user-attachments/assets/99320afc-5715-43c3-9778-58f20b98ccb8" />
 
-### Binary mods
+#### Where is the <PrefPath> folder?
+- Windows: `%APPDATA%\diasurgical\devilutionx\`
+- Linux: `~/.local/share/diasurgical/devilutionx/`
+
+## Lua mods
+Those mods are the most flexible mods and do not require any changes to the binary files, which means you can just drop your files in the mods folder and everything will magically works (hopefully).
+
+The main flow of the lua mod is:
+
+### Create / Call events
+
+In the code, there are a lot of places where a lua event is triggered. They look like this:
+
+```
+LuaEvent("StoreOpened", "adria");
+```
+
+In this example the lua event is triggered when the player talks to Adria the Witch
+
+
+### Listen to events
+Now, on the lua side, we need to listed to the even so we can process it.
+
+E.g:
+
+```lua
+events.StoreOpened.add(function(townerName)
+ -- Do something
+end)
+```
+
+### Process events
+That's when your mod actually do something. When your mod receives a lua event it will trigger the logic defined inside the event listener.
+
+#### Example - Adria Refill Mana
+
+```
+-- Adria Refills Mana Mod
+-- When you visit Adria's shop, your mana is restored to full.
+
+local events = require("devilutionx.events")
+local player = require("devilutionx.player")
+local audio = require("devilutionx.audio")
+
+events.StoreOpened.add(function(townerName)
+  if townerName ~= "adria" then
+    return
+  end
+
+  local p = player.self()
+  if p == nil then
+    return
+  end
+
+  -- Restore mana if player has mana capacity and it's not already full
+  if p.maxMana > 0 and p.mana < p.maxMana then
+    audio.playSfx(audio.SfxID.CastHealing)
+    p:restoreFullMana()
+  end
+end)
+```
+
+The file structure should look like this:
+
+```
+<PrefPath>/mods/adria_refills_mana/
+├── lua/
+│   └── mods/
+│       └── adria_refills_mana/
+│           └── init.lua
+```
+
+- Enable the mod in the settings
+- That's it! Now when your player talks to Adria, she will refill the player's mana and your will be considered a cheater.
+
+## Binary mods
+
+To create binary mods, you need to make changes to the source code and recompile the project. The main advantage of this method is to give you full control of code the downside is that depending on what you are changing you can break compatibility with Diablo/Hellfire or even DevilutionX.
+
 The following is a list of the bare minimum changes that need to be made in order to create a mod and compile a functioning build for Windows.
    * the name of the project, also used for the name of the program (CMakeLists.txt)
    * game ID, also used to distinguish different builds for Multi Player (Source/diablo.h)

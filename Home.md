@@ -16,9 +16,6 @@ Interested in creating mods for DevilutionX? This section covers everything you 
 ### [Mods](https://github.com/diasurgical/devilutionX/wiki/Mods)
 Explore a variety of mods available for DevilutionX that enhance and expand your gameplay experience. This section showcases mods created by the community, offering new features, improvements, and creative twists on the original game. Whether you're looking to add new content, tweak gameplay mechanics, or just experiment with different modifications, this page serves as a hub for discovering and accessing the most popular and innovative mods for DevilutionX. Each mod includes a description and download link, making it easy to find and install the ones that best suit your playstyle.
 
-### [Modding](https://github.com/diasurgical/devilutionX/wiki/Modding)
-Learn how to create your own mods.
-
 ### [Contributing to DevilutionX](https://github.com/diasurgical/devilutionX/wiki/Contributing)
 Learn how you can contribute to the project, whether through code, documentation, or other means. We welcome contributions of all kinds!
 

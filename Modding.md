@@ -39,7 +39,7 @@ The file structure should look like this:
         └── towners.tsv
 ```
 
-<img width="640" height="480" alt="Screenshot From 2026-01-30 11-54-49" src="https://github.com/user-attachments/assets/99320afc-5715-43c3-9778-58f20b98ccb8" />
+<img width="720" height="400" alt="Screenshot From 2026-01-30 11-54-49" src="https://github.com/user-attachments/assets/99320afc-5715-43c3-9778-58f20b98ccb8" />
 
 #### Where is the <PrefPath> folder?
 - Windows: `%APPDATA%\diasurgical\devilutionx\`
@@ -75,7 +75,7 @@ end)
 ### Process events
 That's when your mod actually do something. When your mod receives a lua event it will trigger the logic defined inside the event listener.
 
-#### Example - Adria Refill Mana
+### Example - Adria Refill Mana
 
 ```
 -- Adria Refills Mana Mod

@@ -1,26 +1,26 @@
-# DevilutionX Wiki
+# 🛡️ DevilutionX Wiki
 * [[Home]]
 * [[Features]]
 * [[Summary of Changes in DevilutionX from Diablo]]
 
-## Setup & Installation
+## 💾 Setup & Installation
 * [[Getting Started]]
 * [[Installing]]
 * [[Extracting MPQs from the GoG installer]]
 * [[Setting Up DevilutionX on Retropie]]
 
-## Configuration & Controls
+## ⚙️ Configuration & Controls
 * [[Config File]]
 * [[Launching with Additional Arguments]]
 * [[Keyboard Controls]]
 * [[Game Controller Scheme]]
 * [[Multiplayer]]
 
-## Modding & Community
+## 🛠️ Modding & Community
 * [[Modding]]
 * [[Community Mods]]
 * [[Translation Guide]]
 
-## Development
+## 📜 Development
 * [[Contributing]]
 * [[Code Style]]

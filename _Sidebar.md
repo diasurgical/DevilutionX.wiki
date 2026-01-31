@@ -1,4 +1,4 @@
-DevilutionX Wiki
+# DevilutionX Wiki
 * [[Home]]
 * [[Features]]
 * [[Summary of Changes in DevilutionX from Diablo]]

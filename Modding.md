@@ -8,7 +8,7 @@ This is the simplest way to create a mod. The main advantage is that you can qui
 
 - [List of .tsv files](https://github.com/diasurgical/DevilutionX/tree/master/assets/txtdata)
 
-Making changes to the .tsv files is straightforward, you can use any spritesheet editor for that or even use Notepad. You must find the .tsv file you want to modify, download it, modify it and follow the process below.
+Making changes to the .tsv files is straightforward, you can use any spreadsheet editor for that or even use Notepad. You must find the .tsv file you want to modify, download it, modify it and follow the process below.
 
 You must follow the steps:
 

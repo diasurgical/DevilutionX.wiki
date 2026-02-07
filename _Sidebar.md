@@ -22,5 +22,6 @@
 * [[Translation Guide]]
 
 ## 📜 Development
+* [[Building from Source]]
 * [[Contributing]]
 * [[Code Style]]

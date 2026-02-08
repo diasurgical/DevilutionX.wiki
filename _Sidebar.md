@@ -22,6 +22,6 @@
 * [[Translation Guide]]
 
 ## 📜 Development
-* [[Building from Source]]
+* [Building from Source](./docs/building.md)
 * [[Contributing]]
 * [[Code Style]]

@@ -4,7 +4,7 @@ DevilutionX provides three modes for setting up multiplayer games. These can be 
 
 * ZeroTier
 * Client-Server (TCP)
-* Loopback
+* Offline
 
 Any multiplayer character created in any mode can also be played in any other mode.
 
@@ -42,7 +42,7 @@ If you receive a timeout error after a long pause when attempting to join a TCP 
 
 When troubleshooting TCP connectivity, it is often useful to use a step-by-step approach to make sure that you can establish connections with the host using a more simple network configuration before moving on to a more complex one. You can start by running two game clients on the host system and joining a game using the 127.0.0.1 IP address to verify that the host is listening on the correct TCP port. After that, you can test a local connection using two systems on the local network using the 192.168.X.X address of the host system to test local firewall configuration. Once that is working, you can try using the same two systems on the local network using the public IP of the network to test the port forwarding rules on the router. Following these steps can help you to narrow down the source of network issues that prevent you from hosting games over the internet.
 
-## Loopback
+## Offline
 
 This mode allows you to play solo games using Multiplayer characters without the need for a physical network connection. This is distinct from the Single Player game mode as you cannot use Single Player characters in Multiplayer game modes and vice-versa.
 

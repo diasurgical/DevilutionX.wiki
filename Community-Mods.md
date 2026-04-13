@@ -72,6 +72,12 @@ Repo: https://github.com/diasurgical/devilutionX/pull/551
 
 Repo: https://github.com/diasurgical/devilutionX/pull/542
 
+## Local-Coop
+
+PR: https://github.com/diasurgical/DevilutionX/pull/8354
+
+![Screenshot](https://github.com/user-attachments/assets/858a6503-aef1-4c68-9cd5-fd814d571a17)
+
 ## QOL patches by [@majek](https://github.com/majek)
 
 Repo: https://github.com/majek/devilutionX/commits?author=majek

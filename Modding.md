@@ -39,8 +39,9 @@ The file structure should look like this:
         └── towners.tsv
 ```
 
-To help with placement, utilize this coordinate guide to move characters.
+To help with placement, please feel free to utilize this coordinate guide to move characters.
 The coordinates are listed as X/Y with isometric map alignment:
+
 ```
                   North
                (-1, -1)

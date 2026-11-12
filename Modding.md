@@ -39,6 +39,22 @@ The file structure should look like this:
         └── towners.tsv
 ```
 
+To help with placement, utilize this coordinate guide to move characters.  The coordinates are listed as X/Y with isometric map alignment:
+```
+                  North
+               (-1, -1)
+
+   Northwest                 Northeast
+     (-1, 0)                    (0, -1)
+
+West (-1, +1)        •        East (+1, -1)
+
+   Southwest                 Southeast
+      (0, +1)                   (+1, 0)
+
+                  South
+                 (+1, +1)
+```
 <img width="720" height="400" alt="Screenshot From 2026-01-30 11-54-49" src="https://github.com/user-attachments/assets/99320afc-5715-43c3-9778-58f20b98ccb8" />
 
 #### Where is the <PrefPath> folder?

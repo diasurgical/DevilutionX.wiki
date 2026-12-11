@@ -57,8 +57,6 @@ West (-1, +1)        •        East (+1, -1)
                   South
                  (+1, +1)
 ```
-<img width="720" height="400" alt="Screenshot From 2026-01-30 11-54-49" src="https://github.com/user-attachments/assets/99320afc-5715-43c3-9778-58f20b98ccb8" />
-
 #### Where is the <PrefPath> folder?
 - Windows: `%APPDATA%\diasurgical\devilutionx\`
 - Linux: `~/.local/share/diasurgical/devilutionx/`
